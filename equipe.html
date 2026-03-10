@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Equipe - GOYTA HUB</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="site-header">
+        <div class="logo-container">
+             <a href="index.html" aria-label="Página inicial do GOYTA HUB">
+                <img src="images/goyta-hub-logo.png" alt="Logotipo GOYTA HUB: um foguete branco decolando dentro de um marcador de mapa azul.">
+            </a>
+            <a href="index.html" class="site-title-link" aria-label="Página inicial do GOYTA HUB"><h1 class="site-title">GOYTA HUB</h1></a>
+        </div>
+        <button class="menu-toggle-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-navigation">&#9776;</button>
+        <nav id="main-navigation" aria-label="Navegação principal">
+            <ul class="main-menu" id="main-menu-ul">
+                 <li>
+                    <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="sobre-submenu"><span>Sobre</span></button>
+                    <ul id="sobre-submenu" class="submenu" hidden>
+                        <li><a href="sobre-institucional.html">Sobre</a></li>
+                        <li><a href="ecossistema.html">Ecossistema</a></li>
+                    </ul>
+                </li>
+                <li>
+
+
+
+
+                    <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="startups-submenu"><span>Startup</span></button>
+<ul id="startups-submenu" class="submenu" hidden>
+    <li><a href="tipo-startups.html">Startups</a></li>
+    <li><a href="lista_empresas.html">Empresas</a></li>
+</ul>
+                    <!--<ul id="startups-submenu" class="submenu" hidden>
+                        <li><a href="cadastro-startup.html">Cadastro de Startup</a></li>
+                    </ul> -->
+
+
+
+
+
+
+                    
+                </li>
+                <li>
+                    <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="eventos-submenu"><span>Eventos</span></button>
+                    <ul id="eventos-submenu" class="submenu" hidden>
+                        <li><a href="eventos-locais.html">Local</a></li>
+                        <li><a href="eventos-regionais.html">Regional</a></li>
+                    </ul>
+                </li>
+                <li><a href="noticias.html">Notícias</a></li>
+                <li><a href="equipe.html">Equipe</a></li>
+                <li><a href="parceiros.html">Parceiros</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="content-section team-page" aria-labelledby="page-title-equipe">
+            <h1 id="page-title-equipe">Conheça Nossa Equipe</h1>
+            <p class="intro-equipe">O time por trás do GOYTA HUB, dedicado a impulsionar a inovação e conectar o ecossistema.</p>
+
+            <div class="team-grid" role="list">
+
+                <div class="team-member" role="listitem" tabindex="0"> <!-- tabindex="0" para tornar o card focável -->
+                    <img src="images/revair-mendes.png" alt="Revair Mendes Lourenço: homem de meia idade, pele morena, cabelo crespo curto.">
+                    <div class="member-info">
+                        <h3 class="member-name">Revair Mendes Lourenço</h3>
+                        <p class="member-role">TCO (Chief Technical Officer)</p>
+                    </div>
+                </div>
+
+                <div class="team-member" role="listitem" tabindex="0">
+                    <img src="images/tulio-baita.png" alt="Túlio Baita: homem jovem, pele branca, cabelo curto e liso.">
+                    <div class="member-info">
+                        <h3 class="member-name">Túlio Baita</h3>
+                        <p class="member-role">CEO (Chief Executive Officer)</p>
+                    </div>
+                </div>
+
+                <div class="team-member" role="listitem" tabindex="0">
+                    <img src="images/byanka-assistente.png" alt="Byanka: mulher jovem, pele clara, cabelo longo e liso.">
+                    <div class="member-info">
+                        <h3 class="member-name">Byanka</h3>
+                        <p class="member-role">Operational Assistant</p>
+                    </div>
+                </div>
+
+                <div class="team-member" role="listitem" tabindex="0">
+                    <img src="images/manuela-valentin.png" alt="Manuela Valentin: mulher jovem, pele morena clara, cabelo encaracolado comprido.">
+                    <div class="member-info">
+                        <h3 class="member-name">Manuela Valentin</h3>
+                        <p class="member-role">Operational Assistant</p>
+                    </div>
+                </div>
+
+                <!-- Adicione mais membros da equipe aqui seguindo o mesmo padrão -->
+
+            </div>
+            
+            <a href="index.html" class="back-to-main">Voltar à página principal</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> GOYTA HUB. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOYTA HUB</title>
+    <link rel="stylesheet" href="css/style.css">
+   <!--  <link rel="icon" href="images/goyta-hub-logo.png" type="image/png"> -->
+
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a> 
+    
+
+    <header class="site-header">
+        <div class="logo-container">
+            <a href="index.html" aria-label="Página inicial do GOYTA HUB">
+                <img src="images/goyta-hub-logo.png" alt="Logotipo GOYTA HUB: um foguete branco decolando dentro de um marcador de mapa azul.">
+            </a>
+            <a href="index.html" class="site-title-link" aria-label="Página inicial do GOYTA HUB"><h1 class="site-title">GOYTA HUB</h1></a>
+        </div>
+
+        <button class="menu-toggle-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="main-navigation">
+            &#9776; <!-- Símbolo do Hambúrguer -->
+        </button>
+
+        <nav id="main-navigation" aria-label="Navegação principal">
+            <ul class="main-menu" id="main-menu-ul">
+                <li>
+                    <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="sobre-submenu">
+                        <span>Sobre</span>
+                    </button>
+                    <ul id="sobre-submenu" class="submenu" hidden>
+                        <li><a href="sobre-institucional.html">Sobre</a></li>
+                        <li><a href="ecossistema.html">Ecossistema</a></li>
+                    </ul>
+                </li>
+
+
+
+
+
+
+
+
+
+
+               <li>
+
+<button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="startups-submenu"><span>Startup</span></button>
+<ul id="startups-submenu" class="submenu" hidden>
+    <li><a href="tipo-startups.html">Startups</a></li>
+    <li><a href="lista_empresas.html">Empresas</a></li>
+</ul>
+
+</li>
+
+
+
+
+
+
+
+
+
+
+
+
+                <li>
+                    <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="eventos-submenu">
+                        <span>Eventos</span>
+                    </button>
+                    <ul id="eventos-submenu" class="submenu" hidden>
+                        <li><a href="eventos-locais.html">Local</a></li>
+                        <li><a href="eventos-regionais.html">Regional</a></li>
+                    </ul>
+                </li>
+                <li><a href="noticias.html">Notícias</a></li>
+                <li><a href="equipe.html">Equipe</a></li>
+                <li><a href="parceiros.html">Parceiros</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero-section" aria-labelledby="hero-heading">
+
+
+
+
+
+
+            <div class="hero-content">
+                <h2 id="hero-heading">Bem-vindo ao GOYTA HUB!</h2>
+                <p>Sua plataforma de conexão com o ecossistema de inovação e empreendedorismo.</p>
+
+
+                <a href="cadastro-startup.html" class="btn btn-primary btn-startup">CADASTRE SUA STARTUP</a>
+
+<a href="cadastro-empresa.html" class="btn btn-primary btn-startup">CADASTRE SUA EMPRESA</a>
+            </div>
+
+
+
+<br>
+
+
+
+
+            
+            <div class="video-presentation-container">
+                <h3>Conheça o GOYTA HUB</h3>
+                <div class="video-responsive">
+                    <iframe 
+                        width="560" height="315" 
+                        src="https://www.youtube.com/embed/4mzyxa52bSo" 
+                        title="Vídeo de Apresentação GOYTA HUB" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+        
+        <section id="sobre-preview" aria-labelledby="sobre-preview-heading">
+            <h3 id="sobre-preview-heading">Sobre Nós</h3>
+            <p>O GOYTA HUB é um catalisador de inovação, fomentando o desenvolvimento de startups e conectando talentos e oportunidades na região. <a href="sobre-institucional.html">Saiba mais...</a></p>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> GOYTA HUB. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
